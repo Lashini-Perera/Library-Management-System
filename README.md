@@ -88,16 +88,8 @@ Web development
 Database management
 Frontend & backend integration
 Problem-solving skills
-📁 Project Structure
-project-folder/
-│
-├── css/
-├── js/
-├── images/
-├── database/
-├── screenshots/
-├── index.php
-└── README.md
+
+
 🤝 Contributing
 Fork the repository 🍴
 Create a new branch 🌿
