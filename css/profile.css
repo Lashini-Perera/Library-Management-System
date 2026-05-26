@@ -1,0 +1,83 @@
+/* General body styling */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #c9d6ff, #e2e2e2);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Top bar */
+.top-bar {
+    width: 100%;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo img {
+    height: 50px;
+}
+
+/* Top-right icons */
+.top-icons a {
+    margin-left: 20px;
+    font-size: 20px;
+    color: #007bff;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.top-icons a:hover {
+    color: #0056b3;
+    transform: scale(1.2);
+}
+
+/* Profile card centered under header */
+.profile-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    width: 350px;
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: 100px; 
+}
+
+.profile-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #007bff;
+    margin-bottom: 15px;
+}
+
+.profile-header h2 {
+    margin: 10px 0 5px;
+    color: #1e3a8a;
+}
+
+.student-id {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.profile-body p {
+    font-size: 16px;
+    margin: 10px 0;
+    color: #333;
+}
+
+.profile-body i {
+    margin-right: 8px;
+    color: #007bff;
+}

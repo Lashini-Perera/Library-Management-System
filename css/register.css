@@ -1,0 +1,122 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #333;
+}
+#header {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px; /* space between logo and text */
+    z-index: 1000;
+}
+
+#header .logo {
+    height: auto;
+    width: 80px; 
+}
+
+#header .name {
+    font-style: normal;
+    font-weight: bold;
+    font-size: 22px;
+    line-height: 1.2;
+    color: #1000a0; 
+}
+
+.form-box {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.form-box:hover {
+    transform: translateY(-5px);
+}
+
+.form-box h2 {
+    margin-bottom: 25px;
+    color: #4b4b4b;
+    font-weight: 700;
+    font-size: 28px;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 15px 20px;
+    margin: 15px 0;
+    border: 1.8px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 8px rgba(102,126,234,0.6);
+}
+
+button[type="submit"] {
+    width: 100%;
+    background: #667eea;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background: #5562d6;
+}
+
+
+.top-login-link {
+    position: absolute;
+    top: 50px;
+    right: 50px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: color 0.4s ease, transform 0.3s ease, text-decoration 0.3s ease;
+    text-decoration: none; 
+}
+
+.top-login-link:hover {
+    color: #fff;
+    transform: scale(1.1);
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 450px) {
+    .form-box {
+        padding: 30px 20px;
+    }
+}
